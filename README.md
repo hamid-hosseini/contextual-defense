@@ -4,6 +4,10 @@ Code for learning defenses in zero-sum partially observable games whose dynamics
 
 Each defense is evaluated by its empirical exploitability: its worst-case return against a suite of admissible attackers, including a recurrent-PPO best response trained from scratch against that defense.
 
+**Paper:** Exploitability Bounds for Learned Information States in Zero-Sum Games with Latent Context. Seyed Hamid Hosseini, Seyede Fatemeh Ghoreishi, Mohsen Imani, Mahdi Imani. *AAAI Conference on Artificial Intelligence (AAAI-27)*, 2027.
+
+**Technical appendix:** [`paper/technical-appendix.pdf`](paper/technical-appendix.pdf) — full proofs, benchmark specifications, hyperparameters, and baseline configurations.
+
 ## Benchmarks
 
 | Folder | Benchmark | Results |
@@ -30,6 +34,21 @@ Run each folder's notebooks from inside that folder. A GPU is optional.
 ## Shared evaluation protocol
 
 Each frozen defender plays the same pre-drawn episodes against four admissible attackers: the trained attacker, a myopic best response to the defender's mixed action under the critic, the critic's stage-game equilibrium attacker, and a recurrent-PPO best response trained from scratch against that defender. Defenders sample from their own action distributions, as at deployment. A defender's worst-case return is its lowest mean discounted return over the four attackers, and its empirical exploitability is the gap to the best worst-case return among the evaluated defenders. Every baseline trains for the same number of environment steps as our method.
+
+Exact hyperparameters for every method, and the configuration of each baseline, are in the [technical appendix](paper/technical-appendix.pdf).
+
+## Citation
+
+```bibtex
+@inproceedings{hosseini2027exploitability,
+  title     = {Exploitability Bounds for Learned Information States in
+               Zero-Sum Games with Latent Context},
+  author    = {Hosseini, Seyed Hamid and Ghoreishi, Seyede Fatemeh and
+               Imani, Mohsen and Imani, Mahdi},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}
+```
 
 ## License
 

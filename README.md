@@ -35,7 +35,7 @@ Run each folder's notebooks from inside that folder. A GPU is optional.
 
 Each frozen defender plays the same pre-drawn episodes against four admissible attackers: the trained attacker, a myopic best response to the defender's mixed action under the critic, the critic's stage-game equilibrium attacker, and a recurrent-PPO best response trained from scratch against that defender. Defenders sample from their own action distributions, as at deployment. A defender's worst-case return is its lowest mean discounted return over the four attackers, and its empirical exploitability is the gap to the best worst-case return among the evaluated defenders. Every baseline trains for the same number of environment steps as our method.
 
-Exact hyperparameters for every method, and the configuration of each baseline, are in the [technical appendix](paper/technical-appendix.pdf).
+Exact hyperparameters for every method, and the configuration of each baseline, are in the [technical appendix](paper/Apdx.pdf).
 
 ## Citation
 

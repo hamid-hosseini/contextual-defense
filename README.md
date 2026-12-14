@@ -6,7 +6,7 @@ Each defense is evaluated by its empirical exploitability: its worst-case return
 
 **Paper:** Exploitability Bounds for Learned Information States in Zero-Sum Games with Latent Context. Seyed Hamid Hosseini, Seyede Fatemeh Ghoreishi, Mohsen Imani, Mahdi Imani. *AAAI Conference on Artificial Intelligence (AAAI-27)*, 2027. [Paper](paper/Paper.pdf)
 
-**Technical appendix:** [`paper/technical-appendix.pdf`](paper/Apdx.pdf) — full proofs, benchmark specifications, hyperparameters, and baseline configurations.
+**Technical appendix:** [`paper/technical appendix`](paper/Apdx.pdf) — full proofs, benchmark specifications, hyperparameters, and baseline configurations.
 
 ## Benchmarks
 
